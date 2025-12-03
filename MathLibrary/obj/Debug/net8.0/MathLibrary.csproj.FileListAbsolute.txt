@@ -1,0 +1,4 @@
+C:\Users\lenovo\Desktop\.NET\MathLibrary\obj\Debug\net8.0\MathLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lenovo\Desktop\.NET\MathLibrary\obj\Debug\net8.0\MathLibrary.AssemblyInfoInputs.cache
+C:\Users\lenovo\Desktop\.NET\MathLibrary\obj\Debug\net8.0\MathLibrary.AssemblyInfo.cs
+C:\Users\lenovo\Desktop\.NET\MathLibrary\obj\Debug\net8.0\MathLibrary.csproj.CoreCompileInputs.cache
